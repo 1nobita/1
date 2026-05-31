@@ -1,0 +1,6 @@
+{
+  "name": "AI Interior Design Consultant",
+  "description": "An interactive room makeover application where users select style presets or upload space captures to sweep designs instantly with a sliding comparison. Refine layout details with real-time advisor chat and shop matched decor lists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
